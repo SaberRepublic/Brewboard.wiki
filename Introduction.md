@@ -8,10 +8,10 @@ Brewboard is a carrier board for an Arduino Nano, DFPlayer and GY-521 accelerome
 5. Resistors for battery level checking
 6. 100% open-source
 
-Brewboard was created by Jason Wentzel owner of Saber Republic
+**Brewboard was created by Jason Wentzel owner of Saber Republic**
 
 ### Brewboard would not have been posable without the hard work of the following people;
-Andras Kun (protonerd) - Creator of the DIYino, Co-creator of FX-SaberOS
-JakeS0ft - Creator of Universal Saber Library and S.T.R.E.A.M.
-Jason Brinkerhoff (jbkuma) - proprietor Mad Science Workshoppe, Co-creator of FX-SaberOS
-Sebastien Capou (neskweek) (inactive) - originator of LSOS on which FX-SaberOS is currently based
+* Andras Kun (protonerd) - Creator of the DIYino, Co-creator of FX-SaberOS
+* JakeS0ft - Creator of Universal Saber Library and S.T.R.E.A.M.
+* Jason Brinkerhoff (jbkuma) - proprietor Mad Science Workshoppe, Co-creator of FX-SaberOS
+* Sebastien Capou (neskweek) (inactive) - originator of LSOS on which FX-SaberOS is currently based
