@@ -1,8 +1,8 @@
-### Parts
-Careful attention should be paid when assembling Brewboard as once soldered it is difficult to undo the work!
+# Parts
 ![Parts](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Parts/Parts.png)
+`Careful attention should be paid when assembling Brewboard as once soldered it is difficult to undo the work!`
 
-# Boards are attached in the following way;
+### Boards are attached in the following way;
  
 The Arduino Nano goes on the top side of the board. The outline is around the opensource logo and the pin names should be matched up with the pin names the Nano.   
 ![Nano Placement](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Parts/NanoPlacement.png) 
