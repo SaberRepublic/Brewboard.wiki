@@ -1,6 +1,6 @@
 # Parts
 ![Parts](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Parts/Parts.png)
-```diff
+```json
 Careful attention should be paid when assembling Brewboard as once soldered it is difficult to undo the work!
 ```
 ### Boards are attached in the following way;
