@@ -1,4 +1,5 @@
-Welcome to the Brewboard wiki!
+### Welcome to the Brewboard wiki!
+![Logo](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Logos/SaberRepublicBrewboardFull.png)
 
 Here you will find all the documentation for Brewboard.
 
