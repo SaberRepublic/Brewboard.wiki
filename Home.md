@@ -1,4 +1,5 @@
 Welcome to the Brewboard wiki!
+
 Here you will find all the documentation for Brewboard.
 
 1. [Introduction](https://github.com/SaberRepublic/Brewboard/wiki/Introduction)
