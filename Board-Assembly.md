@@ -1,5 +1,6 @@
 # Parts
 ![Parts](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Parts/Parts.png)
+`All parts should be tested on a breadboard prior to soldering them to a Brewboard this is especially true of the DFPlayer as folks have encountered issues with cheaper knockoffs.`
 
 `Careful attention should be paid when assembling Brewboard as once soldered it is difficult to undo the work!`
 
