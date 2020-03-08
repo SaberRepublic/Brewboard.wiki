@@ -1,0 +1,1 @@
+Perhaps you would like to make your own wiring diagrams, maybe to help others, or maybe you want diagrams of your own custom setups for reference. You can do that with the official Saber Republic Fritzing files
