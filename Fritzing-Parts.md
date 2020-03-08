@@ -1,7 +1,7 @@
 Perhaps you would like to make your own wiring diagrams, maybe to help others, or maybe you want diagrams of your own custom setups for reference. You can do that with the official Saber Republic Fritzing files.
 
-The latest release of Fritzing can be downloaded here: [Fritzing App](https://github.com/fritzing/fritzing-app/releases)
-The Saber Republic part bin can be downloaded here: [Saber Republic Bin](https://github.com/SaberRepublic/Brewboard/blob/master/Fritzing/SaberRepublic.fzbz)
+* The latest release of Fritzing can be downloaded here: [Fritzing App](https://github.com/fritzing/fritzing-app/releases)
+* The Saber Republic part bin can be downloaded here: [Saber Republic Bin](https://github.com/SaberRepublic/Brewboard/blob/master/Fritzing/SaberRepublic.fzbz)
 
 ## Setting up the Saber Republic Bin File is pretty simple.
 
@@ -24,5 +24,6 @@ The Saber Republic part bin can be downloaded here: [Saber Republic Bin](https:/
 ![Icons Working](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Fritzing/6_IconsWorking.png)
 
 7. You can now drag boards into the Breadboard view of Fritzing and make wiring diagrams till your heart's content!
+![Using Boards](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Fritzing/7_UsingTheBoards.png)
 
 ## Have fun!
