@@ -20,7 +20,7 @@ Perhaps you would like to make your own wiring diagrams, maybe to help others, o
 5. The location should be "Documents\Fritzing\Bins" this is the default when the dialogue opens and where Fritzing looks for your user added bin files so it must be saved in this location.
 ![Save File Location](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Fritzing/5_SpecifyFileName.png)
 
-6. With that done Close Fritzing and open it again, you should now see the Saber Republic logo in you Bin Window just select it and you can see all Saber Republic Boards
+6. With that done Close Fritzing and open it again, you should now see the Saber Republic logo in your Bin Window, just select it and you can see all Saber Republic Boards.
 ![Icons Working](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Fritzing/6_IconsWorking.png)
 
 7. You can now drag boards into the Breadboard view of Fritzing and make wiring diagrams till your heart's content!
