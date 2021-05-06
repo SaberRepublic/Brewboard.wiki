@@ -9,7 +9,7 @@ Perhaps you would like to make your own wiring diagrams, maybe to help others, o
 ![Bin Import](https://github.com/SaberRepublic/Brewboard/blob/master/images/Fritzing/1_FritzingImport.png)
 
 2. Next, select the Bin file from the location that you have downloaded it to.
-![File Location](https://github.com/SaberRepublic/Brewboard/blob/master/imags/Fritzing/2_SelectFritzingFiletoOpen.png)
+![File Location](https://github.com/SaberRepublic/Brewboard/blob/master/images/Fritzing/2_SelectFritzingFiletoOpen.png)
 
 3. You should now see the Saber Republic Bin Loaded with a blank icon.
 ![Bin Loaded](https://github.com/SaberRepublic/Brewboard/blob/master/images/Fritzing/3_BinLoaded.png)
