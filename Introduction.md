@@ -1,4 +1,4 @@
-![Brewboard](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Diagrams/FritzingBrewboardV3.png)
+![Brewboard](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Diagrams/BrewboardV4_breadboard.png)
 
 Brewboard is a carrier board for an Arduino Nano, DFPlayer and GY-521 accelerometer. It is designed to make it easy and cheap to build a homebrew soundboard for your saber or other custom props. While it's not as small as other choices on the market it is cheap fully opensource and full-featured. You can use different firmware solutions or roll your own.  
 
