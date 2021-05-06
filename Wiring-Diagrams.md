@@ -1,6 +1,8 @@
 ## Basic Wiring Diagrams
 
-![Basic Pixel Wiring](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Diagrams/BrewboardV3_Pixel.png)
+![Basic Pixel Wiring](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Diagrams/BrewboardV4_2BTN_NeoPixel.png)
 
-![Basic Star LED Wiring](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Diagrams/BrewboardV3_StarLED.png)
+![TP4056 Charge Pixel Wiring](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Diagrams/BrewboardV4_2BTN_NeoPixel_TP4056.pdf)
+
+![Basic Star LED Wiring](https://github.com/SaberRepublic/Brewboard/blob/master/Documentation/Diagrams/BrewboardV4_2BTN_Star.png)
 
